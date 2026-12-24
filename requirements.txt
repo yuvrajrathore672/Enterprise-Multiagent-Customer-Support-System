@@ -14,3 +14,5 @@ langgraph-checkpoint-postgres>=2,<4
 glassflow-rius>=1,<2
 huggingface-hub
 langchain-huggingface
+sqlalchemy
+langchain-google-genai
